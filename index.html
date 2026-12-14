@@ -1,15 +1,255 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katimdev et Alassanedev — équipe de développeurs web au Sénégal. Projets, collaboration et Nuit de Dev.">
+  <meta name="theme-color" content="#073b2a">
+  <title>DevTeam — Katimdev & Alassanedev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Bienvenue ici chez Katimdev et Alassanedev</h1>
-    <p>Nous sommes des etudiants de Bakelitech of technologies  </p>
-    <p>Les nouveaux developpeurs</p> 
-    <p>Nous somme dans un monde de tech</p>
-    
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="DevTeam, accueil">
+        <span class="brand-mark">&lt;/&gt;</span><span>DEV<span class="brand-accent">TEAM</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a href="#accueil">Accueil</a>
+        <a href="#equipe">L'équipe</a>
+        <a href="#projets">Projets</a>
+        <a href="#collaboration">Collaboration</a>
+        <a href="#nuit-dev">Nuit de Dev</a>
+      </div>
+      <a class="btn btn-small btn-nav" href="#participer">Rejoindre l'équipe <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <img class="hero-image" src="assets/nuit-de-dev-hero.png" alt="Deux développeurs travaillant ensemble devant un ordinateur">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot"></span> ÉQUIPE DE DÉVELOPPEMENT · SÉNÉGAL</p>
+          <h1>Deux développeurs.<br><span>Une vision.</span><br>Des projets qui avancent.</h1>
+          <p class="hero-lead">Katimdev et Alassanedev unissent leurs compétences pour concevoir des expériences web utiles, modernes et pensées pour les utilisateurs.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projets">Découvrir nos projets <span>↗</span></a>
+            <a class="btn btn-ghost" href="#nuit-dev">Découvrir la Nuit de Dev</a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="meta-icon">⌘</i> Développement web</span>
+            <span><i class="meta-icon">⌁</i> Travail en équipe</span>
+            <span><i class="meta-icon">⌨</i> Git & GitHub</span>
+          </div>
+        </div>
+        <div class="hero-note">
+          <span class="note-label">NOTRE ESPRIT</span>
+          <strong>Apprendre.</strong>c:\Users\patam\Downloads\devteam-portfolio.zip
+          <strong>Construire.</strong>
+          <strong>Partager.</strong>
+          <p>La collaboration transforme les idées en réalisations.</p>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#equipe" aria-label="Défiler vers l'équipe">↓</a>
+    </section>
+
+    <section class="section team-section" id="equipe">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark-eyebrow">QUI SOMMES-NOUS ?</p>
+          <h2>Une équipe, deux parcours complémentaires.</h2>
+          <p>Nous partageons la même envie : progresser, créer des solutions concrètes et faire grandir une communauté de développeurs.</p>
+        </div>
+        <div class="team-grid">
+          <article class="person-card">
+            <div class="person-top">
+              <div class="avatar avatar-k">K</div>
+              <div><span class="person-role">Développeur web</span><h3>Katimdev</h3></div>
+              <span class="person-number">01</span>
+            </div>
+            <p>Développeur web orienté projets et solutions digitales. Il conçoit des sites web, des boutiques en ligne et des outils numériques adaptés aux besoins des professionnels.</p>
+            <div class="person-tags"><span>HTML & CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+            <div class="person-contact">
+              <a href="https://katimdev.com" target="_blank" rel="noopener">Site professionnel ↗</a>
+              <a href="mailto:katimdev@gmail.com">katimdev@gmail.com</a>
+            </div>
+          </article>
+          <article class="person-card">
+            <div class="person-top">
+              <div class="avatar avatar-a">A</div>
+              <div><span class="person-role">Développeur web</span><h3>Alassanedev</h3></div>
+              <span class="person-number">02</span>
+            </div>
+            <p>Développeur web passionné par la programmation, la résolution de problèmes et le partage de connaissances autour des outils de développement.</p>
+            <div class="person-tags"><span>HTML & CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Python</span><span>PHP</span></div>
+            <div class="person-contact">
+              <a href="https://alassane840.github.io/Travaillons-git-et-github/" target="_blank" rel="noopener">Ressource Git & GitHub ↗</a>
+              <a href="mailto:Alassanedjigo63@gmail.com">Alassanedjigo63@gmail.com</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projets">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark-eyebrow">SÉLECTION DE PROJETS</p>
+          <h2>Des réalisations, des identités propres.</h2>
+          <p>Chaque projet garde son univers graphique. Découvrez les sites et les expériences en ligne.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-katim">
+            <div class="project-preview">
+              <div class="project-browser"><i></i><i></i><i></i><span>katimdev.com</span></div>
+              <div class="preview-content">
+                <span class="preview-kicker">KATIMDEV</span>
+                <strong>Votre présence<br>digitale, autrement.</strong>
+                <span class="preview-button">Découvrir les services</span>
+              </div>
+              <span class="project-index">01 / 03</span>
+            </div>
+            <div class="project-details">
+              <div class="project-title-row"><h3>Katimdev</h3><span class="project-type">Services web</span></div>
+              <p>Site professionnel présentant des services numériques, des offres et des solutions pour les commerçants et les entreprises.</p>
+              <a class="project-link" href="https://katimdev.com" target="_blank" rel="noopener">Visiter le site <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-soumaya">
+            <div class="project-preview">
+              <div class="project-browser"><i></i><i></i><i></i><span>soumayakids.com</span></div>
+              <div class="preview-content">
+                <span class="preview-kicker">SOUMAYA KIDS</span>
+                <strong>Le bonheur<br>des tout-petits.</strong>
+                <span class="preview-button">Explorer la boutique</span>
+              </div>
+              <span class="project-index">02 / 03</span>
+            </div>
+            <div class="project-details">
+              <div class="project-title-row"><h3>Soumaya Kids</h3><span class="project-type">E-commerce</span></div>
+              <p>Boutique en ligne dédiée aux bébés et aux enfants : vêtements, chaussures, accessoires, jouets et puériculture.</p>
+              <a class="project-link" href="https://soumayakids.com" target="_blank" rel="noopener">Visiter le site <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-wore">
+            <div class="project-preview">
+              <div class="project-browser"><i></i><i></i><i></i><span>storebywore.com</span></div>
+              <div class="preview-content">
+                <span class="preview-kicker">STOREBYWORE</span>
+                <strong>Le style à portée<br>de clic.</strong>
+                <span class="preview-button">Voir la boutique</span>
+              </div>
+              <span class="project-index">03 / 03</span>
+            </div>
+            <div class="project-details">
+              <div class="project-title-row"><h3>Storebywore</h3><span class="project-type">Boutique en ligne</span></div>
+              <p>Expérience de vente en ligne autour de la mode, des chaussures et des accessoires.</p>
+              <a class="project-link" href="https://storebywore.com" target="_blank" rel="noopener">Visiter le site <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="project-footnote">Les aperçus sont des illustrations de présentation. Ouvrez chaque site pour découvrir son interface réelle.</p>
+      </div>
+    </section>
+
+    <section class="collab-section" id="collaboration">
+      <div class="container collab-layout">
+        <div>
+          <p class="eyebrow">TRAVAILLER ENSEMBLE</p>
+          <h2>Le code se partage.<br><span>Les compétences grandissent.</span></h2>
+          <p>Nous utilisons Git et GitHub pour suivre les évolutions, partager le code et apprendre à collaborer proprement sur des projets.</p>
+          <a class="btn btn-light" href="https://alassane840.github.io/Travaillons-git-et-github/" target="_blank" rel="noopener">Consulter notre ressource Git & GitHub ↗</a>
+        </div>
+        <div class="workflow-card">
+          <div class="workflow-head"><span class="window-dots">● ● ●</span><span>collaboration.md</span></div>
+          <div class="workflow-code">
+            <p><span class="code-purple">const</span> collaboration = {</p>
+            <p class="indent">idée: <span class="code-green">"Partager"</span>,</p>
+            <p class="indent">équipe: [<span class="code-orange">"Katimdev"</span>,</p>
+            <p class="indent2"><span class="code-orange">"Alassanedev"</span>],</p>
+            <p class="indent">objectif: <span class="code-green">"Construire ensemble"</span></p>
+            <p>};</p>
+            <p class="code-comment">// Chaque contribution compte.</p>
+          </div>
+          <div class="workflow-footer"><span>GIT</span><span>GITHUB</span><span>OPEN TO COLLABORATE</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section night-section" id="nuit-dev">
+      <div class="container">
+        <div class="night-card">
+          <div class="night-copy">
+            <p class="eyebrow">UN RENDEZ-VOUS POUR LES PASSIONNÉS DU CODE</p>
+            <span class="edition-pill">PREMIÈRE ÉDITION · VENDREDI</span>
+            <h2>Nuit <span>de Dev</span></h2>
+            <p class="night-lead">Une soirée pour coder, apprendre, échanger et construire ensemble.</p>
+            <p>Pour cette première édition, Katimdev et Alassanedev lancent une rencontre entre développeurs. L'objectif : travailler sur des idées, partager des expériences et créer des liens entre passionnés du numérique.</p>
+            <div class="night-values"><span>⌨ Coder</span><span>✦ Partager</span><span>↗ Innover</span></div>
+            <a class="btn btn-primary" href="#participer">Participer à la prochaine édition <span>↗</span></a>
+            <small>La date précise, les horaires et le lieu seront communiqués aux participants.</small>
+          </div>
+          <div class="night-image" role="img" aria-label="Deux développeurs travaillent ensemble pendant une session de programmation nocturne"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section join-section" id="participer">
+      <div class="container join-layout">
+        <div class="section-heading join-heading">
+          <p class="eyebrow dark-eyebrow">LA COMMUNAUTÉ VOUS ATTEND</p>
+          <h2>La prochaine Nuit de Dev se construit avec vous.</h2>
+          <p>Vous êtes développeur débutant, étudiant ou confirmé ? Présentez-vous et manifestez votre intérêt pour les prochaines éditions.</p>
+          <div class="join-note"><span class="join-icon">+</span><span>Ouvert aux développeurs et passionnés du numérique.</span></div>
+        </div>
+        <form class="join-form" id="joinForm">
+          <label for="name">Votre nom</label>
+          <input id="name" name="name" type="text" placeholder="Ex. Amadou Ndiaye" required>
+          <label for="level">Votre niveau</label>
+          <select id="level" name="level" required>
+            <option value="">Sélectionner votre niveau</option>
+            <option>Débutant</option>
+            <option>Étudiant en informatique</option>
+            <option>Développeur junior</option>
+            <option>Développeur confirmé</option>
+            <option>Autre passionné du numérique</option>
+          </select>
+          <label for="tech">Technologies ou domaines</label>
+          <input id="tech" name="tech" type="text" placeholder="Ex. HTML, CSS, PHP, JavaScript">
+          <label for="message">Votre motivation <span>(facultatif)</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="Dites-nous ce que vous aimeriez apprendre ou partager..."></textarea>
+          <button class="btn btn-primary form-submit" type="submit">Envoyer ma candidature sur WhatsApp <span>↗</span></button>
+          <p class="form-help">Le bouton prépare un message WhatsApp à envoyer. Aucun compte n'est créé sur ce site.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-strip">
+      <div class="container contact-strip-inner">
+        <div><p class="eyebrow">UN PROJET OU UNE IDÉE ?</p><h2>Construisons la suite ensemble.</h2></div>
+        <a class="btn btn-light" href="mailto:katimdev@gmail.com">Nous contacter par e-mail ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#accueil"><span class="brand-mark">&lt;/&gt;</span><span>DEV<span class="brand-accent">TEAM</span></span></a>
+      <p>Katimdev & Alassanedev · Sénégal</p>
+      <p>© <span id="year"></span> DevTeam. Tous droits réservés.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
